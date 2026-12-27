@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Voxel Isle</title>
+  <link rel="stylesheet" href="src/style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="vignette"></div>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">◆</span><span>VOXEL<span>ISLE</span></span></div>
+    <div class="clock"><span id="sunIcon">☀</span><span id="timeText">12:00</span></div>
+  </header>
+  <div id="crosshair"></div>
+  <aside class="quest">
+    <p>EXPEDITION</p>
+    <div><span class="check">✓</span><span>Reach the island</span></div>
+  </aside>
+  <div id="toast">A small world awaits</div>
+  <nav class="hotbar">
+    <button class="slot active" data-block="grass"><span class="cube grass-cube"></span><b>1</b></button>
+    <button class="slot" data-block="wood"><span class="cube wood-cube"></span><b>2</b></button>
+    <button class="slot" data-block="stone"><span class="cube stone-cube"></span><b>3</b></button>
+    <button class="slot" data-block="leaves"><span class="cube leaves-cube"></span><b>4</b></button>
+  </nav>
+  <div class="controls"><b>WASD</b> Move &nbsp; <b>SPACE</b> Jump &nbsp; <b>CLICK</b> Mine / Place</div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
